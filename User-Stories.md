@@ -6,7 +6,10 @@ CONFIRMATION: Each time the game board is modified, the card numbers and suits w
 
 
 CARD: As a user, I want to be able to deal four cards at once, one to each column.
-CONVERSATION: Need the controller to deal 4 card objects,
+CONVERSATION: Need the controller to deal 4 card objects, when the cards are dealt they need to each be unique.
+The 4 cards should be different every time, dealing the first 4 cards in game two shouldn't 
+give me the same cards it did in game one.
+
 CONFIRMATION: 
 
 CARD: As a user, I want to be able to view my score so that I can keep track of my progress.
