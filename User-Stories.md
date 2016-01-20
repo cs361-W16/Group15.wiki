@@ -19,3 +19,8 @@ CONFIRMATION:
 CARD: As a user, I want to move the top card in a pile to an empty row if there is one so that I can progress in the game.
 CONVERSATION: Need the controller to know when a row is empty,
 CONFIRMATION:
+
+
+CARD: As a user, I want to be able to view my score so that I can keep track of my progress.
+CONVERSATION: The score that is kept is simply the number of cards that you have drawn from the deck. The fewer the cards you have left at the end (the more cards that have been dealt), the better. In order to win the game, you must reach a score of 48 meaning all cards have been drawn and only aces remain.
+CONFIRMATION: Starting with a full deck of 52 cards, the initial score should be zero because no cards have been drawn. After drawing the first card, the score should be one since one card was drawn. Following this format, drawing n cards from the deck should increase the score by n. The score at any point in the game should be the starting size of the deck minus the current size of deck.
