@@ -25,4 +25,9 @@ CONFIRMATION: Starting with a full deck of 52 cards, the initial score should be
 Alec
 CARD: As a player, I want to be able click a button and reset the game at any point so that I can try again.
 CONVERSATION: We can implament a button that just refreshes the page, since the game is stateless and uses AJAX.
+CONFIRMATION: Created an HTML button the uses the Javascript 'history.go(0)' function. Passes test.
+
+Alec
+CARD: As a player, I want the board to reflect the current state of the game so that I can figure out my next move.
+CONVERSATION: We can implament this by having a JSON file that holds information about the current state of the game, using POST and GET methods in the controller to update and retrieve the information.
 CONFIRMATION:
