@@ -19,7 +19,9 @@ CONFIRMATION:
 
 Nic
 CARD: As a user, I want to be able to view my score so that I can keep track of my progress.
+
 CONVERSATION: A user's score is simply the number of cards that you have drawn from the deck. The more you draw from the deck, the better. In order to win the game, the user must reach a score of 48 meaning all cards have been drawn and only aces remain.
+
 CONFIRMATION: Starting with a full deck of 52 cards, the initial score should be zero because no cards have been drawn. After drawing the first four cards, the score should be four since four cards were drawn. Following this, drawing any n cards from the deck should increase the score by n.
 
 Alec
