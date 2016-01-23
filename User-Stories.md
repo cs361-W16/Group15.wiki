@@ -1,6 +1,6 @@
 User Stories for Group 15
 
-Nic
+
 CARD: As a user, I want to see the cards in four columns so that I know what move to make next.
 CONVERSATION: When I hit the draw button to begin the game, I want to see one card in each of the 4 columns. Then I will be able to discern whether or not there are moves available. If I have no remaining moves, which I will be able to tell by looking at the game board, then I will draw a new set of 4 cards.
 CONFIRMATION: Each time the game board is modified, the card numbers and suits will be displayed in the four columns.
@@ -17,10 +17,10 @@ CARD: As a user, I want to move the top card in a pile to an empty row if there 
 CONVERSATION: Need the controller to know when a row is empty,
 CONFIRMATION:
 
-Daniel
+Nic
 CARD: As a user, I want to be able to view my score so that I can keep track of my progress.
-CONVERSATION: The score that is kept is simply the number of cards that you have drawn from the deck. The fewer the cards you have left at the end (the more cards that have been dealt), the better. In order to win the game, you must reach a score of 48 meaning all cards have been drawn and only aces remain.
-CONFIRMATION: Starting with a full deck of 52 cards, the initial score should be zero because no cards have been drawn. After drawing the first card, the score should be one since one card was drawn. Following this format, drawing n cards from the deck should increase the score by n. The score at any point in the game should be the starting size of the deck minus the current size of deck.
+CONVERSATION: A user's score is simply the number of cards that you have drawn from the deck. The more you draw from the deck, the better. In order to win the game, the user must reach a score of 48 meaning all cards have been drawn and only aces remain.
+CONFIRMATION: Starting with a full deck of 52 cards, the initial score should be zero because no cards have been drawn. After drawing the first four cards, the score should be four since four cards were drawn. Following this, drawing any n cards from the deck should increase the score by n.
 
 Alec
 CARD: As a player, I want to be able click a button and reset the game at any point so that I can try again.
