@@ -5,6 +5,16 @@ CARD: As a user, I want to see the cards in four columns so that I know what mov
 CONVERSATION: When I hit the draw button to begin the game, I want to see one card in each of the 4 columns. Then I will be able to discern whether or not there are moves available. If I have no remaining moves, which I will be able to tell by looking at the game board, then I will draw a new set of 4 cards.
 CONFIRMATION: Each time the game board is modified, the card numbers and suits will be displayed in the four columns.
 
+Alex
+CARD: As a developer, I want to create an object that allows modifications to be handed from the model to the controller to the view and back, so that the code is stateless.
+CONVERSATION: After actions are completed by the user, data will need to be transferred outside of the model. 
+CONFIRMATION: The object will take changes and pass them between the model, view, and controller using JSON.
+
+Alex
+CARD: 
+CONVERSATION:
+CONFIRMATION: 
+
 Daniel
 CARD: As a user, I want to be able to deal four cards at once, one to each column.
 CONVERSATION: Need the controller to deal 4 card objects, when the cards are dealt they need to each be unique.
@@ -24,10 +34,10 @@ CONFIRMATION: Starting with a full deck of 52 cards, the initial score should be
 
 Alec
 CARD: As a player, I want to be able click a button and reset the game at any point so that I can try again.
-CONVERSATION: We can implament a button that just refreshes the page, since the game is stateless and uses AJAX.
+CONVERSATION: We can implement a button that just refreshes the page, since the game is stateless and uses AJAX.
 CONFIRMATION: Created an HTML button the uses the Javascript 'history.go(0)' function. Passes test.
 
 Alec
 CARD: As a player, I want the board to reflect the current state of the game so that I can figure out my next move.
-CONVERSATION: We can implament this by having a JSON file that holds information about the current state of the game, using POST and GET methods in the controller to update and retrieve the information.
+CONVERSATION: We can implement this by having a JSON file that holds information about the current state of the game, using POST and GET methods in the controller to update and retrieve the information.
 CONFIRMATION:
